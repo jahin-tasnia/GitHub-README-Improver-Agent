@@ -1,0 +1,11 @@
+fastapi
+uvicorn[standard]
+groq
+pydantic
+pydantic-settings
+python-dotenv
+httpx
+pytest
+pytest-asyncio
+streamlit
+pyperclip
